@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ferrous-weaver-459612-j2",
+  "private_key_id": "e04a9880de8332a6268def3529e637d464897ae0",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC+Viw80U9r7PRd\nPfQCRE1BoZ4osazw3h3cJgl7I9O4nVvcHdymAxj8sZyTx37WMjR4IbPPcBqgTkeo\n3a6ndkhtUy4eNIeFvyiwxjIVVE8K9mHXD2NP1uxD3kIXiChwb8BQv+vGqonkOxlz\nHkNsSGB8TCa5iTXtzvYSzW9i7aMEA4DYgLnhLzRfaGYCOXPgAg/4vkFQV2g4Vp0R\nhI3rLPSnMF5e93S4PvPns2s7hAQvjOqij1FoNNW3fDB32OMRojY17+K7tdEf+Vi5\nvnuCWKGWQCLKcM6JTXX0wB3MN+YDH70290HKCGCdd5Rfyp3spV5oyXaintJlXxsV\nny7qqKPfAgMBAAECggEAAqeNAmQg6W5qkgpVJtrxAONSI1snAEz4uaNGKpN7Vm3L\nZCx+cUpFxPBtMJptqGsW1D4UFeaIWIf+89nzn55EsFGiqQUuhqz90klRVX7Rg2Og\nRbGPPwPOU7v7y/w4JClK01V54lFqjuZMGpDne9Eel10whRHm0KQ8RlLbJNQPm/Sy\nZGWMk0AuzHAPV4CVm9+4phXrElmNonlUh/wMVyWqdbL0rgUviEEB3svV0j3986t/\nFXfnwEGFaTaD3mCq1REELOe0YOFsn52LeUJgYtVPBxjXbHAqYAEcLPd+dazzJqnR\n7KEzaWoTi+L90B9+ATJKIpawxVqezkRql7jft2b2MQKBgQDjb8mXB3bNXCgOBYJT\nfmr5uz3x2YK64S3UZN9Ph0radjogU4DKv3aJ3ILW675QFCp245d+ekmRGUDCdWQ9\nn8MddHpjiP3/dFfljIcPrUoo2XT6ilAZhVZdI8feArLjFPpgGXDod/b7pnNTHLb8\nJ8O3dAUKzx/Qa/v5T0G7hEvxywKBgQDWPZkstagkvP0vN43sKBRrcODlhBmVPs0x\nnnqUUoQaXn/wd51w/axe5S4qaraGRG6Qmtb+BIemcXBX6ahnVwaFc6DUvbJbLqob\nkGjQ4pYSrAZj1LBxvzU52FgzIsC3+aM9DzSNPprtqHEDVKMAPurNXLqEdh4NfT8K\nNW3aZQ1DvQKBgDHwO71TwDw7PfhGMWWP3oFTIbjW36OVCfEW7QmTVVY+m2i5rQ/X\nlnmS14/FV5ZRtzk/o+X7h+e6OcP47rexOrBfAPiV/d93dk1K2+UPUbdCeDMC56+S\n3XG6B4qx4QGHe6paK7Z/kNWUqMHZDjyzpn/Dk8/ZxsyGyV7mjjJUTDCdAoGATQBY\nxIQKCiJPEaBzBxUkubUZcAS5uTWYRKRERHkf9+ZNL52eXdUfFgBjRmWSctG3t4uf\niC8SnlUZXs+hcnsJ4f88KBqCN1mfVEbkFWfLLqzboxf3zvo9ZCwJD2AHSliUPkbv\nyXBd+NtYuyy5ZUY32FXix+c4R/rjJIUtlZhKWzUCgYEAxa+YI8GxIH/D5jO8IlR+\nHi3Gx6pBXM8AJqNUFtJHvoyVdaIfQoKj283ftBm2drN95O38wUO2Y2TuTJbZzRdU\nwQa2Pd7b5kocM3wvOwXY2/evYSYFw2Rrc8mjUl6CKqLc2n9UxpZWA0CxiNPkC508\nNBlotdIzwCjvtcwHBTsULT0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "etl-service@ferrous-weaver-459612-j2.iam.gserviceaccount.com",
+  "client_id": "106898647994625611288",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/etl-service%40ferrous-weaver-459612-j2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
